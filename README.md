@@ -15,6 +15,3 @@ Supports basic **CRUD operations**, searching by amount range, and viewing the t
 - **View total balance**  
 
 ---
-
-## Project Structure
-
